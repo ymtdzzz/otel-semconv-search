@@ -23,16 +23,16 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@astrojs/preact": "^6.1.6",
+    "@astrojs/preact": "^6.1.7",
     "@orama/orama": "^3.1.18",
-    "astro": "^7.4.14",
-    "marked": "^18.4.0",
-    "preact": "^11.2.0"
+    "astro": "^7.5.0",
+    "marked": "^18.4.1",
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.10",
     "@testing-library/preact": "^3.2.6",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "happy-dom": "^21.0.4",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
